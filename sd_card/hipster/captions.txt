@@ -1,0 +1,90 @@
+/hipster/hottake/hottake_01.wav|THIS DESK NEEDS BETTER ZONING.
+/hipster/hottake/hottake_02.wav|JUST CITING MY SOURCES.
+/hipster/hottake/hottake_03.wav|LOWER CARBON FOOTPRINT.
+/hipster/hottake/hottake_04.wav|LET'S UNPACK THAT BOX.
+/hipster/hottake/hottake_05.wav|LATE-STAGE DESK CLUTTER.
+/hipster/hottake/hottake_06.wav|LET'S HEAR FROM EXPERTS.
+/hipster/hottake/hottake_07.wav|HEARD A 3-HOUR PODCAST.
+/hipster/hottake/hottake_08.wav|NORMALIZE READING MANUALS.
+/hipster/hottake/hottake_09.wav|FREE SPEECH WITH FOOTNOTES.
+/hipster/hottake/hottake_10.wav|WHERE'S THE BIKE LANE?
+/hipster/hottake/hottake_11.wav|OBLIGATED TO CORRECT YOU.
+/hipster/hottake/hottake_12.wav|40% TOO AGGRESSIVE.
+/hipster/hottake/hottake_13.wav|CARBON OFFSET THAT TRUCK.
+/hipster/hottake/hottake_14.wav|COMPOSTING IN THE GARAGE.
+/hipster/hottake/hottake_15.wav|UNEXAMINED ASSUMPTIONS.
+/hipster/hottake/hottake_16.wav|ETHICALLY SOURCED USB?
+/hipster/hottake/hottake_17.wav|I HAVE A CHART FOR THAT.
+/hipster/hottake/hottake_18.wav|NPR TOTE BAG IN DANGER.
+/hipster/hottake/hottake_19.wav|ENTHUSIASTICALLY INFORMED.
+/hipster/hottake/hottake_20.wav|LET'S FORM A SUBCOMMITTEE.
+/hipster/factcheck/factcheck_01.wav|FACT CHECK: MOSTLY FALSE.
+/hipster/factcheck/factcheck_02.wav|ZERO STUDIES AGREE.
+/hipster/factcheck/factcheck_03.wav|ZOOM OUT ON THE DATA.
+/hipster/factcheck/factcheck_04.wav|CITATION NEEDED!
+/hipster/factcheck/factcheck_05.wav|4 OUT OF 5 PINOCCHIOS.
+/hipster/factcheck/factcheck_06.wav|CORRELATION != CAUSATION.
+/hipster/factcheck/factcheck_07.wav|WRONG ON THE Y-AXIS.
+/hipster/factcheck/factcheck_08.wav|TERRIBLE IN A SPREADSHEET.
+/hipster/factcheck/factcheck_09.wav|YELLING != MATH.
+/hipster/factcheck/factcheck_10.wav|SAMPLE SIZE: ONE GUY.
+/hipster/factcheck/factcheck_11.wav|ADJUSTED FOR INFLATION: NO.
+/hipster/factcheck/factcheck_12.wav|RAN THE NUMBERS: YIKES.
+/hipster/factcheck/factcheck_13.wav|NOT PEER-REVIEWED.
+/hipster/factcheck/factcheck_14.wav|CLASSIC STRAWMAN.
+/hipster/factcheck/factcheck_15.wav|CONFIDENT, STILL WRONG.
+/hipster/prank_water/prank_water_01.wav|IS THAT EVEN FILTERED?!
+/hipster/prank_water/prank_water_02.wav|FAIR-TRADE SWEATER SOAKED!
+/hipster/prank_water/prank_water_03.wav|YOU DILUTED MY MATCHA!
+/hipster/prank_water/prank_water_04.wav|TERRIBLE WATER OPTICS.
+/hipster/prank_water/prank_water_05.wav|HANDCRAFTED IN BROOKLYN!
+/hipster/prank_horn/prank_horn_01.wav|NOISE ORDINANCE VIOLATION!
+/hipster/prank_horn/prank_horn_02.wav|CHECK THE DECIBELS!
+/hipster/prank_horn/prank_horn_03.wav|SO MATURE... AIR HORN.
+/hipster/prank_horn/prank_horn_04.wav|SILENCING MY VOICE!
+/hipster/prank_horn/prank_horn_05.wav|ALMOST SPILLED MY OAT MILK!
+/hipster/prank_wrench/prank_wrench_01.wav|OSHA VIOLATION!
+/hipster/prank_wrench/prank_wrench_02.wav|VIOLENCE IS NEVER THE ANSWER!
+/hipster/prank_wrench/prank_wrench_03.wav|TRY A LISTENING CIRCLE!
+/hipster/prank_wrench/prank_wrench_04.wav|RIGHT ON THE MAN-BUN!
+/hipster/prank_wrench/prank_wrench_05.wav|FILING WITH HR!
+/hipster/prank_splat/prank_splat_01.wav|WAS THAT NON-GMO?!
+/hipster/prank_splat/prank_splat_02.wav|RUINED MY KNIT SWEATER!
+/hipster/prank_splat/prank_splat_03.wav|GARAGE SALAD BAR VIBES.
+/hipster/prank_splat/prank_splat_04.wav|TOTAL FOOD WASTE!
+/hipster/prank_splat/prank_splat_05.wav|CAN'T SEE MY CHARTS!
+/hipster/prank_cap/prank_cap_01.wav|DON'T TOUCH THE MAN-BUN!
+/hipster/prank_cap/prank_cap_02.wav|PERSONAL SPACE, PLEASE!
+/hipster/prank_cap/prank_cap_03.wav|MESSING UP MY VIBE!
+/hipster/prank_cap/prank_cap_04.wav|HANDS OFF THE TOP KNOT!
+/hipster/prank_cap/prank_cap_05.wav|USE YOUR WORDS!
+/hipster/talk_reply/talk_reply_01.wav|INTERESTING... STILL WRONG.
+/hipster/talk_reply/talk_reply_02.wav|VALIDATED & FACT-CHECKED.
+/hipster/talk_reply/talk_reply_03.wav|QUOTING YOU ON MY BLOG.
+/hipster/talk_reply/talk_reply_04.wav|BRINGING THE NUANCE.
+/hipster/talk_reply/talk_reply_05.wav|MY CHART IS BETTER.
+/hipster/talk_reply/talk_reply_06.wav|5-PART FRAMEWORK TIME.
+/hipster/unplug/unplug_01.wav|OFF-GRID & SUSTAINABLE.
+/hipster/unplug/unplug_02.wav|CLEAN PORTABLE ENERGY!
+/hipster/unplug/unplug_03.wav|CONSERVING POWER.
+/hipster/plugin/plugin_01.wav|IS THIS OUTLET SOLAR?
+/hipster/plugin/plugin_02.wav|RENEWABLE CREDITS?
+/hipster/plugin/plugin_03.wav|CHARGING WITH GUILT.
+/hipster/low_batt/low_batt_01.wav|NEED INFRASTRUCTURE!
+/hipster/low_batt/low_batt_02.wav|LOW POWER, SEND MATCHA.
+/hipster/low_batt/low_batt_03.wav|PLUG ME IN!
+/hipster/alert_bambu/alert_bambu_01.wav|BAMBU PRINT COMPLETE!
+/hipster/alert_bambu/alert_bambu_02.wav|BAMBU PAUSED!
+/hipster/alert_bambu/alert_bambu_03.wav|BAMBU PRINTER ERROR!
+/hipster/alert_bambu/alert_bambu_04.wav|PRINT DONE ON A2L!
+/hipster/alert_bambu/alert_bambu_05.wav|CHECK BAMBU FILAMENT!
+/hipster/alert_weather/alert_weather_01.wav|SEVERE WEATHER!
+/hipster/alert_weather/alert_weather_02.wav|NWS WARNING: STAY SAFE!
+/hipster/alert_weather/alert_weather_03.wav|MAJOR STORM WARNING!
+/hipster/alert_weather/alert_weather_04.wav|EXTREME WEATHER ALERT!
+/hipster/alert_weather/alert_weather_05.wav|SEVERE STORM INCOMING!
+/hipster/alert_market/alert_market_01.wav|BIG MARKET SWING!
+/hipster/alert_market/alert_market_02.wav|MAJOR S&P 500 MOVE!
+/hipster/alert_market/alert_market_03.wav|BITCOIN ROLLERCOASTER!
+/hipster/alert_market/alert_market_04.wav|HUGE MARKET SWING!
+/hipster/alert_market/alert_market_05.wav|CHECK YOUR PORTFOLIO!

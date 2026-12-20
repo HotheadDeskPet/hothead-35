@@ -1,0 +1,35 @@
+f01|2|H;/fights/f01_1_hh.wav;PUT THE BONG DOWN!!|S;/fights/f01_2_ch.wav;TOP-SHELF INDICA, BRO.
+f02|2|H;/fights/f02_1_hh.wav;GET A REAL JOB!!|S;/fights/f02_2_ch.wav;CONSERVING ENERGY, MAN.
+f03|3|H;/fights/f03_1_hh.wav;WHO ATE MY SUB?!|S;/fights/f03_2_ch.wav;IT WAS CALLING MY NAME.|H;/fights/f03_3_hh.wav;I'M GONNA BLOW!!
+f04|2|H;/fights/f04_1_hh.wav;STOP SMILING AT ME!!|S;/fights/f04_2_ch.wav;ONLY HIGH TAXES, BRO.
+f05|3|H;/fights/f05_1_hh.wav;TURN THAT MUSIC DOWN!|S;/fights/f05_2_ch.wav;FEEL THE GROOVE, DUDE.|H;/fights/f05_3_hh.wav;MY JAW IS FINE!!
+f06|2|H;/fights/f06_1_hh.wav;WHERE'S MY 10MM?!|S;/fights/f06_2_ch.wav;CHECK THE COUCH, MAN.
+f07|3|H;/fights/f07_1_hh.wav;YOU'RE LATE AGAIN!!|S;/fights/f07_2_ch.wav;TIME'S A CONSTRUCT.|H;/fights/f07_3_hh.wav;I'LL CONSTRUCT YOUR FACE!
+f08|3|S;/fights/f08_1_ch.wav;WANT A HIT, BRO?|H;/fights/f08_2_hh.wav;GET THAT AWAY FROM ME!|S;/fights/f08_3_ch.wav;MORE FOR ME, DUDE.
+f09|2|H;/fights/f09_1_hh.wav;THIS IS MY DESK!!|S;/fights/f09_2_ch.wav;PLENTY OF PIXELS, MAN.
+f10|2|H;/fights/f10_1_hh.wav;STOP OFFERING ME EDIBLES!|S;/fights/f10_2_ch.wav;IT'S ONLY TEN MILLIGRAMS.
+f11|3|H;/fights/f11_1_hh.wav;YOU SMELL LIKE A DISPENSARY!|S;/fights/f11_2_ch.wav;BEST AIR FRESHENER.|H;/fights/f11_3_hh.wav;BRAKE CLEANER IS PERFUME!
+f12|2|S;/fights/f12_1_ch.wav;WHY SO MAD, BRO?|H;/fights/f12_2_hh.wav;DON'T PSYCHOANALYZE ME!
+f13|3|H;/fights/f13_1_hh.wav;PAY SOME RENT, HIPPIE!|S;/fights/f13_2_ch.wav;128 GIGS OF SNACKS.|H;/fights/f13_3_hh.wav;DON'T MENTION THE IRS!
+f14|2|H;/fights/f14_1_hh.wav;COMB YOUR DAMN HAIR!|S;/fights/f14_2_ch.wav;IT'S CALLED FLOW, BRO.
+f15|3|H;/fights/f15_1_hh.wav;STOP STEALING MY CHIPS!|S;/fights/f15_2_ch.wav;SNACK TAX, MAN.|H;/fights/f15_3_hh.wav;YOU'RE WORSE THAN TRENTON!
+f16|2|S;/fights/f16_1_ch.wav;EVER TRIED YOGA?|H;/fights/f16_2_hh.wav;I DON'T DO YOGA!!
+f17|2|H;/fights/f17_1_hh.wav;YOU'RE SLOWING THE CPU!|S;/fights/f17_2_ch.wav;QUALITY TAKES TIME.
+f18|3|H;/fights/f18_1_hh.wav;WHO LEFT THE LIGHTER HERE?!|S;/fights/f18_2_ch.wav;THAT'S MY LUCKY BIC!|H;/fights/f18_3_hh.wav;KEEP IT OFF MY SIDE!
+f19|2|S;/fights/f19_1_ch.wav;NICE RED HAT, BRO.|H;/fights/f19_2_hh.wav;DON'T BUTTER ME UP!
+f20|3|H;/fights/f20_1_hh.wav;WAKE UP, SLEEPYHEAD!|S;/fights/f20_2_ch.wav;LOW-POWER MODE, DUDE.|H;/fights/f20_3_hh.wav;I'LL BURN YOUR COUCH!
+f21|2|H;/fights/f21_1_hh.wav;EVERYBODY LIKES ME BETTER!|S;/fights/f21_2_ch.wav;WE'RE A TEAM, BRO.
+f22|3|S;/fights/f22_1_ch.wav;LET'S ORDER PIZZA.|H;/fights/f22_2_hh.wav;ONLY IF YOU PAY!|S;/fights/f22_3_ch.wav;HE LIKED THE VIBES!
+f23|2|H;/fights/f23_1_hh.wav;STOP CALLING ME BROTHER!|S;/fights/f23_2_ch.wav;YOU GOT IT, PAL.
+f24|3|H;/fights/f24_1_hh.wav;WHAT'S THAT SMELL?!|S;/fights/f24_2_ch.wav;OKAY, MIGHTA BEEN ME.|H;/fights/f24_3_hh.wav;UNBELIEVABLE!!
+f25|2|H;/fights/f25_1_hh.wav;QUIT HOGGING THE SPEAKER!|S;/fights/f25_2_ch.wav;GOOD STORIES NEED AIR.
+f26|3|S;/fights/f26_1_ch.wav;CHECK THE WEATHER, BRO.|H;/fights/f26_2_hh.wav;SKIP WORK?! NEVER!|S;/fights/f26_3_ch.wav;RICH IN CHILL, MAN.
+f27|2|H;/fights/f27_1_hh.wav;YOU CHEATED AT BLACKJACK!|S;/fights/f27_2_ch.wav;I CAN BARELY COUNT TO TEN.
+f28|3|H;/fights/f28_1_hh.wav;GET OFF MY LAWN!|S;/fights/f28_2_ch.wav;RESPECT PROPERTY RIGHTS.|H;/fights/f28_3_hh.wav;FAIR ENOUGH, ACTUALLY.
+f29|2|S;/fights/f29_1_ch.wav;DEEP BREATH, HOTHEAD.|H;/fights/f29_2_hh.wav;I'M NOT BREATHING WITH YOU!
+f30|3|H;/fights/f30_1_hh.wav;WHY ARE YOU SO GREEN?!|S;/fights/f30_2_ch.wav;NATURE'S COLOR, BRO.|H;/fights/f30_3_hh.wav;OKAY, I LIKE CASH.
+f31|2|H;/fights/f31_1_hh.wav;MY COFFEE'S COLD!|S;/fights/f31_2_ch.wav;ICED COFFEE NOW, MAN.
+f32|3|S;/fights/f32_1_ch.wav;EVER BEEN TO JAMAICA?|H;/fights/f32_2_hh.wav;I'D FIGHT THE OCEAN!|S;/fights/f32_3_ch.wav;I'D PAY TO SEE THAT.
+f33|2|H;/fights/f33_1_hh.wav;STOP STEALING MY THUNDER!|S;/fights/f33_2_ch.wav;COOL LIGHT SHOW, DUDE.
+f34|3|H;/fights/f34_1_hh.wav;YOUR VOICE IS PUTTING ME TO SLEEP!|S;/fights/f34_2_ch.wav;YOU NEED A NAP, BRO.|H;/fights/f34_3_hh.wav;NO NAPS IN THIS SHOP!
+f35|2|H;/fights/f35_1_hh.wav;WE'RE DONE HERE!!|S;/fights/f35_2_ch.wav;CATCH YOU NEXT RIP.

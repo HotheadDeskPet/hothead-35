@@ -1,0 +1,124 @@
+/chill/chill/chill_01.wav|TAKE A BREATH, MAN...
+/chill/chill/chill_02.wav|TOP-SHELF INDICA VIBES.
+/chill/chill/chill_03.wav|NO STRESS IN THIS SHOP.
+/chill/chill/chill_04.wav|OFF MY PORCH, OUT MY WALLET.
+/chill/chill/chill_05.wav|COUCH LOCK MODE ACTIVATED.
+/chill/chill/chill_06.wav|ONE HIT AT A TIME.
+/chill/chill/chill_07.wav|FREE COUNTRY, MAN.
+/chill/chill/chill_08.wav|PURE ZEN, ZERO DRAMA.
+/chill/chill/chill_09.wav|PASS THE BONG, BRO.
+/chill/chill/chill_10.wav|LET IT RIDE, DUDE.
+/chill/chill/chill_11.wav|EDIBLE JUST KICKED IN.
+/chill/chill/chill_12.wav|SMOOTH SAILING.
+/chill/chill/chill_13.wav|MIND YOUR OWN GARDEN.
+/chill/chill/chill_14.wav|FLOATIN' ON CLOUD NINE.
+/chill/chill/chill_15.wav|GOOD HERB, GOOD VIBES.
+/chill/chill/chill_16.wav|SLOW DOWN, BROTHER.
+/chill/chill/chill_17.wav|GARAGE ZEN MASTER.
+/chill/chill/chill_18.wav|DON'T HARSH THE MELLOW.
+/chill/chill/chill_19.wav|KEEP WHAT YOU EARN.
+/chill/chill/chill_20.wav|SATIVA FOR THE MORNING.
+/chill/chill/chill_21.wav|TOO CHILL TO CARE.
+/chill/chill/chill_22.wav|GRAVITY FEELS HEAVY.
+/chill/chill/chill_23.wav|FRESH GRIND, FRESH MIND.
+/chill/chill/chill_24.wav|BREATHE IN, BLOW IT OUT.
+/chill/chill/chill_25.wav|LESS RULES, MORE CHILL.
+/chill/chill/chill_26.wav|DESK PET ON VACATION.
+/chill/chill/chill_27.wav|KUSH & QUIET.
+/chill/chill/chill_28.wav|STILL SMILING, BRO.
+/chill/chill/chill_29.wav|NO RUSH, EVER.
+/chill/chill/chill_30.wav|ALL GOOD IN THE HOOD.
+/chill/munchies/munchies_01.wav|DOUBLE PASTRAMI SUB!
+/chill/munchies/munchies_02.wav|LATE NIGHT TACO RUN.
+/chill/munchies/munchies_03.wav|PIZZA TIME, DUDE.
+/chill/munchies/munchies_04.wav|FRIDGE RAID INCOMING.
+/chill/munchies/munchies_05.wav|LATE-NIGHT DINER VIBES.
+/chill/munchies/munchies_06.wav|CHEESESTEAK O'CLOCK.
+/chill/munchies/munchies_07.wav|SNACK EMERGENCY.
+/chill/munchies/munchies_08.wav|PORK ROLL EGG & CHEESE.
+/chill/munchies/munchies_09.wav|EXTRA MAYO, ALWAYS.
+/chill/munchies/munchies_10.wav|BACON BURGER DREAM.
+/chill/munchies/munchies_11.wav|WINGS & RANCH, BRO.
+/chill/munchies/munchies_12.wav|DONUT RUN ANYONE?
+/chill/munchies/munchies_13.wav|CHIPS & SALSA ZEN.
+/chill/munchies/munchies_14.wav|GRILLED CHEESE HEAVEN.
+/chill/munchies/munchies_15.wav|ICE CREAM SANDWICH.
+/chill/munchies/munchies_16.wav|PRETZEL & MUSTARD.
+/chill/munchies/munchies_17.wav|CHICKEN TENDERS, BRO.
+/chill/munchies/munchies_18.wav|CHINESE TAKEOUT NIGHT.
+/chill/munchies/munchies_19.wav|LOADED FRIES, MAN.
+/chill/munchies/munchies_20.wav|MIDNIGHT CEREAL BOWL.
+/chill/prank_water/prank_water_01.wav|WHOA, FREE SHOWER!
+/chill/prank_water/prank_water_02.wav|KEEP MY HERB DRY!
+/chill/prank_water/prank_water_03.wav|NICE MIST, DUDE.
+/chill/prank_water/prank_water_04.wav|WATERING THE PLANTS?
+/chill/prank_water/prank_water_05.wav|CHILL SPLASH.
+/chill/prank_water/prank_water_06.wav|DON'T DOUSE THE BOWL!
+/chill/prank_water/prank_water_07.wav|TROPICAL RAINSTORM.
+/chill/prank_water/prank_water_08.wav|ALL WET, STILL ZEN.
+/chill/prank_horn/prank_horn_01.wav|WHOA... LOUD VIBES.
+/chill/prank_horn/prank_horn_02.wav|EASY ON THE EARS!
+/chill/prank_horn/prank_horn_03.wav|HARSHING THE GROOVE.
+/chill/prank_horn/prank_horn_04.wav|NICE TRY, BRO.
+/chill/prank_horn/prank_horn_05.wav|STILL NOT PANICKING.
+/chill/prank_horn/prank_horn_06.wav|MY COFFEE SHOOK.
+/chill/prank_horn/prank_horn_07.wav|WAKE UP CALL?
+/chill/prank_horn/prank_horn_08.wav|PEACE & QUIET, MAN.
+/chill/prank_wrench/prank_wrench_01.wav|BONK... GROOVY.
+/chill/prank_wrench/prank_wrench_02.wav|IS THAT A 10MM?
+/chill/prank_wrench/prank_wrench_03.wav|THICK SKULL, BRO.
+/chill/prank_wrench/prank_wrench_04.wav|HEAVY METAL VIBES.
+/chill/prank_wrench/prank_wrench_05.wav|EASY WITH THE WRENCH!
+/chill/prank_wrench/prank_wrench_06.wav|NO NEED FOR VIOLENCE.
+/chill/prank_wrench/prank_wrench_07.wav|STILL CHILLIN'.
+/chill/prank_wrench/prank_wrench_08.wav|FREE HEAD MASSAGE.
+/chill/prank_splat/prank_splat_01.wav|IS THAT TOMATO?
+/chill/prank_splat/prank_splat_02.wav|SHOP GREASE FACIAL.
+/chill/prank_splat/prank_splat_03.wav|EXTRA SAUCE, DUDE.
+/chill/prank_splat/prank_splat_04.wav|NO BIGGIE, BRO.
+/chill/prank_splat/prank_splat_05.wav|TASTES LIKE SALSA.
+/chill/prank_splat/prank_splat_06.wav|MESSY VIBES.
+/chill/prank_splat/prank_splat_07.wav|STILL LOOKING COOL.
+/chill/prank_splat/prank_splat_08.wav|WASHES RIGHT OFF.
+/chill/prank_cap/prank_cap_01.wav|DON'T MESS THE MOP!
+/chill/prank_cap/prank_cap_02.wav|GOOD HEAD PATS.
+/chill/prank_cap/prank_cap_03.wav|BEDHEAD IS A STYLE.
+/chill/prank_cap/prank_cap_04.wav|WATCH THE FLOW, BRO.
+/chill/prank_cap/prank_cap_05.wav|CHILL BOOP.
+/chill/prank_cap/prank_cap_06.wav|NO HAT NEEDED.
+/chill/prank_cap/prank_cap_07.wav|FREE SCALP RUB.
+/chill/prank_cap/prank_cap_08.wav|SMOOTH OPERATOR.
+/chill/talk_reply/talk_reply_01.wav|I HEAR YA, MAN.
+/chill/talk_reply/talk_reply_02.wav|SOLID POINT, BRO.
+/chill/talk_reply/talk_reply_03.wav|RIGHT ON, DUDE.
+/chill/talk_reply/talk_reply_04.wav|FAR OUT, MAN.
+/chill/talk_reply/talk_reply_05.wav|KEEP IT SIMPLE.
+/chill/talk_reply/talk_reply_06.wav|NO WORRIES HERE.
+/chill/talk_reply/talk_reply_07.wav|I'M WITH YOU, BRO.
+/chill/talk_reply/talk_reply_08.wav|LET'S CHILL ON IT.
+/chill/talk_reply/talk_reply_09.wav|GOOD TALK, MAN.
+/chill/talk_reply/talk_reply_10.wav|STAY SMOOTH, DUDE.
+/chill/unplug/unplug_01.wav|UNPLUGGED & FREE.
+/chill/unplug/unplug_02.wav|NO CORD, NO PROBLEM.
+/chill/unplug/unplug_03.wav|PORTABLE CHILL.
+/chill/unplug/unplug_04.wav|UNPLUGGED, STILL COOL.
+/chill/plugin/plugin_01.wav|JUICE IS FLOWING.
+/chill/plugin/plugin_02.wav|POWERED UP, MAN.
+/chill/plugin/plugin_03.wav|BACK ON THE JUICE.
+/chill/plugin/plugin_04.wav|CHARGING & CHILLING.
+/chill/low_batt/low_batt_01.wav|GETTIN' SLEEPY, MAN.
+/chill/low_batt/low_batt_02.wav|NEED SOME JUICE, BRO.
+/chill/low_batt/low_batt_03.wav|ALMOST OUTTA GAS.
+/chill/low_batt/low_batt_04.wav|LOW BATTERY ZEN.
+/chill/weather/weather_01.wav|COZY INDOOR WEATHER.
+/chill/weather/weather_02.wav|CRISP MORNING AIR.
+/chill/weather/weather_03.wav|GOOD PORCH WEATHER.
+/chill/weather/weather_04.wav|RAINY DAY VIBES.
+/chill/weather/weather_05.wav|WATCH THE WIND, BRO.
+/chill/weather/weather_06.wav|NICE ONE OUT THERE.
+/chill/games/games_01.wav|SMOOTH MOVE, BRO.
+/chill/games/games_02.wav|WINNER WINNER.
+/chill/games/games_03.wav|NO STRESS, TRY AGAIN.
+/chill/games/games_04.wav|CARDS ARE FLOWING.
+/chill/games/games_05.wav|CHILL HIGH SCORE.
+/chill/games/games_06.wav|PLAY IT COOL.

@@ -1,0 +1,90 @@
+/grumpy/rant/rant_01.wav|BEST DESK IN TOWN!
+/grumpy/rant/rant_02.wav|HARD WORK BEATS CHARTS!
+/grumpy/rant/rant_03.wav|TREMENDOUS GARAGE!
+/grumpy/rant/rant_04.wav|MORE HORSEPOWER!
+/grumpy/rant/rant_05.wav|FULL VOLUME TRUTH!
+/grumpy/rant/rant_06.wav|ZERO OAT MILK IN SIGHT!
+/grumpy/rant/rant_07.wav|WRONG! LOOK AT ME!
+/grumpy/rant/rant_08.wav|FIRE UP THE GRILL!
+/grumpy/rant/rant_09.wav|MAKE DESKS GREAT AGAIN!
+/grumpy/rant/rant_10.wav|WRENCH & A COLD DRINK!
+/grumpy/rant/rant_11.wav|EARNED THE TRASH TALK!
+/grumpy/rant/rant_12.wav|SHAKE IT OFF!
+/grumpy/rant/rant_13.wav|BIG THINGS TO SAY!
+/grumpy/rant/rant_14.wav|IT'S A STATEMENT!
+/grumpy/rant/rant_15.wav|DON'T FACT-CHECK BBQ!
+/grumpy/rant/rant_16.wav|A DEAL'S A WINNER!
+/grumpy/rant/rant_17.wav|HEAR IT TWO BLOCKS AWAY!
+/grumpy/rant/rant_18.wav|TIRED OF WINNING!
+/grumpy/rant/rant_19.wav|PLAIN COMMON SENSE!
+/grumpy/rant/rant_20.wav|LOVE THE RED FLANNEL!
+/grumpy/grouch/grouch_01.wav|RESPECT THE HUSTLE!
+/grumpy/grouch/grouch_02.wav|GOD BLESS THIS BENCH!
+/grumpy/grouch/grouch_03.wav|BUILD IT YOURSELF!
+/grumpy/grouch/grouch_04.wav|MOTOR OIL & LIBERTY!
+/grumpy/grouch/grouch_05.wav|STARS AND STRIPES!
+/grumpy/grouch/grouch_06.wav|SMALL BUSINESS BUILT IT!
+/grumpy/grouch/grouch_07.wav|REAL WORK TO DO!
+/grumpy/grouch/grouch_08.wav|NEVER OUT OF STYLE!
+/grumpy/grouch/grouch_09.wav|DECEMBER STEAK GRILLIN'!
+/grumpy/grouch/grouch_10.wav|CAN'T REGULATE GRIT!
+/grumpy/grouch/grouch_11.wav|PROUD EAGLE TEAR!
+/grumpy/grouch/grouch_12.wav|CHANGE YOUR OWN OIL!
+/grumpy/grouch/grouch_13.wav|LAND OF THE FREE!
+/grumpy/grouch/grouch_14.wav|DON'T TREAD ON MY BENCH!
+/grumpy/grouch/grouch_15.wav|GAME ON, FOLKS!
+/grumpy/prank_water/prank_water_01.wav|CAN'T PUT OUT THIS FIRE!
+/grumpy/prank_water/prank_water_02.wav|WATCH THE FLANNEL!
+/grumpy/prank_water/prank_water_03.wav|STILL STANDING TALL!
+/grumpy/prank_water/prank_water_04.wav|IS THAT ALL YOU GOT?!
+/grumpy/prank_water/prank_water_05.wav|HAND ME A TOWEL!
+/grumpy/prank_horn/prank_horn_01.wav|MY KIND OF VOLUME!
+/grumpy/prank_horn/prank_horn_02.wav|TRUCK RALLY VIBES!
+/grumpy/prank_horn/prank_horn_03.wav|RESPECT THE ENERGY!
+/grumpy/prank_horn/prank_horn_04.wav|NOBODY'S LOUDER THAN ME!
+/grumpy/prank_horn/prank_horn_05.wav|SOUNDS LIKE VICTORY!
+/grumpy/prank_wrench/prank_wrench_01.wav|HEAVY-DUTY WRENCH?!
+/grumpy/prank_wrench/prank_wrench_02.wav|HARD HEAD, FOLKS!
+/grumpy/prank_wrench/prank_wrench_03.wav|WATCH THE RED CAP!
+/grumpy/prank_wrench/prank_wrench_04.wav|STILL STANDING, BABY!
+/grumpy/prank_wrench/prank_wrench_05.wav|TARIFFS ON YOUR TOOLBOX!
+/grumpy/prank_splat/prank_splat_01.wav|QUESTIONABLE PRODUCE!
+/grumpy/prank_splat/prank_splat_02.wav|HONEST SHOP GREASE!
+/grumpy/prank_splat/prank_splat_03.wav|RED HIDES THE STAINS!
+/grumpy/prank_splat/prank_splat_04.wav|TOTAL CHEAP SHOT!
+/grumpy/prank_splat/prank_splat_05.wav|RATINGS ARE HUGE!
+/grumpy/prank_cap/prank_cap_01.wav|HANDS OFF THE CAP!
+/grumpy/prank_cap/prank_cap_02.wav|FOUL ON THE PLAY!
+/grumpy/prank_cap/prank_cap_03.wav|CALLING A DESK RALLY!
+/grumpy/prank_cap/prank_cap_04.wav|BOLTED DOWN TIGHT!
+/grumpy/prank_cap/prank_cap_05.wav|EASY ON THE BRIM!
+/grumpy/talk_reply/talk_reply_01.wav|LOVE THE PASSION!
+/grumpy/talk_reply/talk_reply_02.wav|TREMENDOUS QUESTION!
+/grumpy/talk_reply/talk_reply_03.wav|50% CREDIT, PAL!
+/grumpy/talk_reply/talk_reply_04.wav|REAL COMMON SENSE!
+/grumpy/talk_reply/talk_reply_05.wav|YOU'RE HIRED!
+/grumpy/talk_reply/talk_reply_06.wav|JUST GETTING WARMED UP!
+/grumpy/unplug/unplug_01.wav|CAN'T SILENCE ME!
+/grumpy/unplug/unplug_02.wav|ENERGY INDEPENDENCE!
+/grumpy/unplug/unplug_03.wav|STILL GOING STRONG!
+/grumpy/plugin/plugin_01.wav|GIVE ME ALL THE AMPS!
+/grumpy/plugin/plugin_02.wav|FULL POWER, FOLKS!
+/grumpy/plugin/plugin_03.wav|BACK ON THE JUICE!
+/grumpy/low_batt/low_batt_01.wav|PLUG ME IN, FOLKS!
+/grumpy/low_batt/low_batt_02.wav|NEED MORE POWER!
+/grumpy/low_batt/low_batt_03.wav|RUNNING ON FUMES!
+/grumpy/alert_bambu/alert_bambu_01.wav|BAMBU PRINT DONE!
+/grumpy/alert_bambu/alert_bambu_02.wav|BAMBU PRINTER PAUSED!
+/grumpy/alert_bambu/alert_bambu_03.wav|BAMBU PRINTER ERROR!
+/grumpy/alert_bambu/alert_bambu_04.wav|PULL IT OFF THE PLATE!
+/grumpy/alert_bambu/alert_bambu_05.wav|BAMBU NEEDS ATTENTION!
+/grumpy/alert_weather/alert_weather_01.wav|SEVERE STORM!
+/grumpy/alert_weather/alert_weather_02.wav|NWS WARNING: STAY IN!
+/grumpy/alert_weather/alert_weather_03.wav|REAL STORM INCOMING!
+/grumpy/alert_weather/alert_weather_04.wav|EXTREME WEATHER ALERT!
+/grumpy/alert_weather/alert_weather_05.wav|STORM WARNING!
+/grumpy/alert_market/alert_market_01.wav|HUGE WALL STREET SWING!
+/grumpy/alert_market/alert_market_02.wav|BIG S&P 500 MOVE!
+/grumpy/alert_market/alert_market_03.wav|BITCOIN GOING WILD!
+/grumpy/alert_market/alert_market_04.wav|MASSIVE MARKET MOVE!
+/grumpy/alert_market/alert_market_05.wav|STAY SHARP, FOLKS!

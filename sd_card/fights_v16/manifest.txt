@@ -1,0 +1,70 @@
+hipster_grumpy|hipster_grumpy_01|3|D;/fights_v16/hipster_grumpy_01_1_hp.wav;TEACHABLE MOMENT.|M;/fights_v16/hipster_grumpy_01_2_gr.wav;BUY THE DIP, FOLKS!|D;/fights_v16/hipster_grumpy_01_3_hp.wav;READ THE REPORTS.
+hipster_grumpy|hipster_grumpy_02|3|M;/fights_v16/hipster_grumpy_02_1_gr.wav;DRINKING LAWN CLIPPINGS?|D;/fights_v16/hipster_grumpy_02_2_hp.wav;CEREMONIAL MATCHA!|M;/fights_v16/hipster_grumpy_02_3_gr.wav;BLACK COFFEE & BACON!
+hipster_grumpy|hipster_grumpy_03|3|D;/fights_v16/hipster_grumpy_03_1_hp.wav;HAT IS SCREAMING.|M;/fights_v16/hipster_grumpy_03_2_gr.wav;CINNAMON ROLL BUN!|D;/fights_v16/hipster_grumpy_03_3_hp.wav;FAIR-TRADE CONDITIONER.
+hipster_grumpy|hipster_grumpy_04|3|M;/fights_v16/hipster_grumpy_04_1_gr.wav;3D PRINTER: WINNER!|D;/fights_v16/hipster_grumpy_04_2_hp.wav;FACT CHECK: OVERSEAS!|M;/fights_v16/hipster_grumpy_04_3_gr.wav;PRINTING ON THE DESK!
+hipster_grumpy|hipster_grumpy_05|3|D;/fights_v16/hipster_grumpy_05_1_hp.wav;TALK CLIMATE POLICY!|M;/fights_v16/hipster_grumpy_05_2_gr.wav;MORE GRILLING DAYS!|D;/fights_v16/hipster_grumpy_05_3_hp.wav;NOT HOW SCIENCE WORKS.
+hipster_grumpy|hipster_grumpy_06|3|M;/fights_v16/hipster_grumpy_06_1_gr.wav;40 PERMITS FOR A SHED!|D;/fights_v16/hipster_grumpy_06_2_hp.wav;CODES SAVE YOUR TRUCK!|M;/fights_v16/hipster_grumpy_06_3_gr.wav;PAPERWORK'S COLLAPSING!
+hipster_grumpy|hipster_grumpy_07|3|D;/fights_v16/hipster_grumpy_07_1_hp.wav;TRUCKS ARE TOO BIG.|M;/fights_v16/hipster_grumpy_07_2_gr.wav;HAUL TOOLS IN A HATCHBACK?|D;/fights_v16/hipster_grumpy_07_3_hp.wav;CARGO E-BIKES!
+hipster_grumpy|hipster_grumpy_08|3|M;/fights_v16/hipster_grumpy_08_1_gr.wav;CUT TAXES & RED TAPE!|D;/fights_v16/hipster_grumpy_08_2_hp.wav;WHO FIXES ROUTE 195?|M;/fights_v16/hipster_grumpy_08_3_gr.wav;POTHOLES STILL THERE!
+hipster_grumpy|hipster_grumpy_09|3|D;/fights_v16/hipster_grumpy_09_1_hp.wav;YELLING IN A TRUCK.|M;/fights_v16/hipster_grumpy_09_2_gr.wav;WHISPERING TURTLENECKS!|D;/fights_v16/hipster_grumpy_09_3_hp.wav;NOT A MONSTER TRUCK RALLY.
+hipster_grumpy|hipster_grumpy_10|3|M;/fights_v16/hipster_grumpy_10_1_gr.wav;PLASTIC CUP HYPOCRISY!|D;/fights_v16/hipster_grumpy_10_2_hp.wav;COMPOSTABLE BIO-RESIN!|M;/fights_v16/hipster_grumpy_10_3_gr.wav;PLASTIC WITH GUILT!
+hipster_grumpy|hipster_grumpy_11|3|D;/fights_v16/hipster_grumpy_11_1_hp.wav;NOT A CITATION!|M;/fights_v16/hipster_grumpy_11_2_gr.wav;ASK ANY DINER COOK!|D;/fights_v16/hipster_grumpy_11_3_hp.wav;NOT A REAL SAMPLE!
+hipster_grumpy|hipster_grumpy_12|3|M;/fights_v16/hipster_grumpy_12_1_gr.wav;FREE MARKET BABY!|D;/fights_v16/hipster_grumpy_12_2_hp.wav;IT'S A CASINO!|M;/fights_v16/hipster_grumpy_12_3_gr.wav;WINNING AT THE TABLE!
+hipster_grumpy|hipster_grumpy_13|3|D;/fights_v16/hipster_grumpy_13_1_hp.wav;BUILD HIGH-SPEED RAIL!|M;/fights_v16/hipster_grumpy_13_2_gr.wav;FINISH ONE EXIT FIRST!|D;/fights_v16/hipster_grumpy_13_3_hp.wav;FUND TRANSIT!
+hipster_grumpy|hipster_grumpy_14|3|M;/fights_v16/hipster_grumpy_14_1_gr.wav;GRANDMA'S PROTEST SWEATER?|D;/fights_v16/hipster_grumpy_14_2_hp.wav;NORDIC HERITAGE WOOL!|M;/fights_v16/hipster_grumpy_14_3_gr.wav;BEST DAY OF THE YEAR!
+hipster_grumpy|hipster_grumpy_15|3|D;/fights_v16/hipster_grumpy_15_1_hp.wav;MAYBE COMPROMISE?|M;/fights_v16/hipster_grumpy_15_2_gr.wav;DEAL: ADMIT I'M RIGHT!|D;/fights_v16/hipster_grumpy_15_3_hp.wav;JUST LIKE CONGRESS.
+hipster_grumpy|hipster_grumpy_16|2|D;/fights_v16/hipster_grumpy_16_1_hp.wav;DID YOU READ THE BILL?|M;/fights_v16/hipster_grumpy_16_2_gr.wav;2,000 PAGES = DISASTER!
+hipster_grumpy|hipster_grumpy_17|2|M;/fights_v16/hipster_grumpy_17_1_gr.wav;WHAT WHEN IT'S CLOUDY?|D;/fights_v16/hipster_grumpy_17_2_hp.wav;GRID BATTERY STORAGE!
+hipster_grumpy|hipster_grumpy_18|2|D;/fights_v16/hipster_grumpy_18_1_hp.wav;WORKS EVERYWHERE ELSE.|M;/fights_v16/hipster_grumpy_18_2_gr.wav;6-MONTH WAIT FOR X-RAY!
+hipster_grumpy|hipster_grumpy_19|2|M;/fights_v16/hipster_grumpy_19_1_gr.wav;STEAKS VS QUINOA!|D;/fights_v16/hipster_grumpy_19_2_hp.wav;CHECK YOUR CHOLESTEROL.
+hipster_grumpy|hipster_grumpy_20|2|D;/fights_v16/hipster_grumpy_20_1_hp.wav;LOWER YOUR VOICE.|M;/fights_v16/hipster_grumpy_20_2_gr.wav;MY BELL RINGS LOUD!
+hipster_grumpy|hipster_grumpy_21|2|M;/fights_v16/hipster_grumpy_21_1_gr.wav;TAXING EVERYTHING!|D;/fights_v16/hipster_grumpy_21_2_hp.wav;CARBON FEE ON MUFFLER.
+hipster_grumpy|hipster_grumpy_22|2|D;/fights_v16/hipster_grumpy_22_1_hp.wav;STOP SAYING NONSENSE.|M;/fights_v16/hipster_grumpy_22_2_gr.wav;STOP SAYING PROBLEMATIC!
+hipster_grumpy|hipster_grumpy_23|2|M;/fights_v16/hipster_grumpy_23_1_gr.wav;NAME ONE THING!|D;/fights_v16/hipster_grumpy_23_2_hp.wav;THE WEATHER SERVICE!
+hipster_grumpy|hipster_grumpy_24|2|D;/fights_v16/hipster_grumpy_24_1_hp.wav;TAX BILLIONAIRES!|M;/fights_v16/hipster_grumpy_24_2_gr.wav;THEY'LL MOVE TO FLORIDA!
+hipster_grumpy|hipster_grumpy_25|2|M;/fights_v16/hipster_grumpy_25_1_gr.wav;CAN'T CHANGE A TIRE!|D;/fights_v16/hipster_grumpy_25_2_hp.wav;I HAVE ROADSIDE ASSIST!
+hipster_grumpy|hipster_grumpy_26|2|D;/fights_v16/hipster_grumpy_26_1_hp.wav;HISTORY WILL JUDGE US.|M;/fights_v16/hipster_grumpy_26_2_gr.wav;CRUSHED IN THE RATINGS!
+hipster_grumpy|hipster_grumpy_27|2|M;/fights_v16/hipster_grumpy_27_1_gr.wav;KEEP GAS STOVES!|D;/fights_v16/hipster_grumpy_27_2_hp.wav;INDUCTION IS FASTER!
+hipster_grumpy|hipster_grumpy_28|2|D;/fights_v16/hipster_grumpy_28_1_hp.wav;SLOGANS & FLAGS.|M;/fights_v16/hipster_grumpy_28_2_gr.wav;SPREADSHEET SNOOZE!
+hipster_grumpy|hipster_grumpy_29|2|M;/fights_v16/hipster_grumpy_29_1_gr.wav;ARM WRESTLE ME!|D;/fights_v16/hipster_grumpy_29_2_hp.wav;MODERATED TOWN HALL!
+hipster_grumpy|hipster_grumpy_30|2|D;/fights_v16/hipster_grumpy_30_1_hp.wav;HEY, CLEAN THE DESK.|M;/fights_v16/hipster_grumpy_30_2_gr.wav;BIPARTISAN UNITY!
+hothead_hipster|hothead_hipster_01|3|D;/fights_v16/hothead_hipster_01_1_hp.wav;PUBLIC HEALTH CONCERN.|H;/fights_v16/hothead_hipster_01_2_hh.wav;OFF MY DESK!|D;/fights_v16/hothead_hipster_01_3_hp.wav;TRY DEEP BREATHING.
+hothead_hipster|hothead_hipster_02|3|H;/fights_v16/hothead_hipster_02_1_hh.wav;LOOKS LIKE COOLANT!|D;/fights_v16/hothead_hipster_02_2_hp.wav;ORGANIC MATCHA!|H;/fights_v16/hothead_hipster_02_3_hh.wav;RAGE & COFFEE!
+hothead_hipster|hothead_hipster_03|3|D;/fights_v16/hothead_hipster_03_1_hp.wav;YELLING REDUCES EFFICACY.|H;/fights_v16/hothead_hipster_03_2_hh.wav;100% BOOT OUT THE DOOR!|D;/fights_v16/hothead_hipster_03_3_hp.wav;CLASSIC AD HOMINEM.
+hothead_hipster|hothead_hipster_04|3|H;/fights_v16/hothead_hipster_04_1_hh.wav;NICE MAN-BUN, PAL!|D;/fights_v16/hothead_hipster_04_2_hp.wav;NOT A GREAT LOOK.|H;/fights_v16/hothead_hipster_04_3_hh.wav;THIS IS A GARAGE!
+hothead_hipster|hothead_hipster_05|2|D;/fights_v16/hothead_hipster_05_1_hp.wav;ANGER WORKSHOP?|H;/fights_v16/hothead_hipster_05_2_hh.wav;SMUG LIBRARIAN!
+hothead_hipster|hothead_hipster_06|2|H;/fights_v16/hothead_hipster_06_1_hh.wav;STOP FACT-CHECKING ME!|D;/fights_v16/hothead_hipster_06_2_hp.wav;CLEAR MISINFORMATION.
+hothead_hipster|hothead_hipster_07|2|D;/fights_v16/hothead_hipster_07_1_hp.wav;TOOL TRUCK CARBON?|H;/fights_v16/hothead_hipster_07_2_hh.wav;DON'T TRASH THE TRUCK!
+hothead_hipster|hothead_hipster_08|2|H;/fights_v16/hothead_hipster_08_1_hh.wav;SPEAK ENGLISH, BUDDY!|D;/fights_v16/hothead_hipster_08_2_hp.wav;FOUR SYLLABLES != PLOT.
+hothead_hipster|hothead_hipster_09|2|D;/fights_v16/hothead_hipster_09_1_hp.wav;TOXIC MASCULINITY?|H;/fights_v16/hothead_hipster_09_2_hh.wav;I'M A SPARK PLUG!
+hothead_hipster|hothead_hipster_10|2|H;/fights_v16/hothead_hipster_10_1_hh.wav;DON'T SAY UNPACK!|D;/fights_v16/hothead_hipster_10_2_hp.wav;UNPACKING THAT TRIGGER.
+hothead_grumpy|hothead_grumpy_01|3|M;/fights_v16/hothead_grumpy_01_1_gr.wav;GREAT RED HAT!|H;/fights_v16/hothead_grumpy_01_2_hh.wav;I WORE IT FIRST!|M;/fights_v16/hothead_grumpy_01_3_gr.wav;PLENTY OF HAT ENERGY!
+hothead_grumpy|hothead_grumpy_02|3|H;/fights_v16/hothead_grumpy_02_1_hh.wav;STOP SAYING FOLKS!|M;/fights_v16/hothead_grumpy_02_2_gr.wav;THOUSANDS WATCHING!|H;/fights_v16/hothead_grumpy_02_3_hh.wav;JUST ME & A SANDWICH!
+hothead_grumpy|hothead_grumpy_03|3|M;/fights_v16/hothead_grumpy_03_1_gr.wav;NEED BETTER BRANDING!|H;/fights_v16/hothead_grumpy_03_2_hh.wav;BUSINESS IS BOOMING!|M;/fights_v16/hothead_grumpy_03_3_gr.wav;SECRETARY OF YELLING!
+hothead_grumpy|hothead_grumpy_04|3|H;/fights_v16/hothead_grumpy_04_1_hh.wav;TOO LOUD FOR TUESDAY!|M;/fights_v16/hothead_grumpy_04_2_gr.wav;YOU'RE YELLING LOUDER!|H;/fights_v16/hothead_grumpy_04_3_hh.wav;IT'S MY DESK!
+hothead_grumpy|hothead_grumpy_05|2|M;/fights_v16/hothead_grumpy_05_1_gr.wav;TARIFF THE PRANKS!|H;/fights_v16/hothead_grumpy_05_2_hh.wav;TARIFF YOUR MOUTH!
+hothead_grumpy|hothead_grumpy_06|2|H;/fights_v16/hothead_grumpy_06_1_hh.wav;IT'S A $30 SCREEN!|M;/fights_v16/hothead_grumpy_06_2_gr.wav;HIGHEST-RATED SCREEN!
+hothead_grumpy|hothead_grumpy_07|2|M;/fights_v16/hothead_grumpy_07_1_gr.wav;AGREE ON MATCHA GUY!|H;/fights_v16/hothead_grumpy_07_2_hh.wav;BOTH GIVE ME MIGRAINES!
+hothead_grumpy|hothead_grumpy_08|2|H;/fights_v16/hothead_grumpy_08_1_hh.wav;LIKE A STOCK TICKER!|M;/fights_v16/hothead_grumpy_08_2_gr.wav;WATCHING THE ECONOMY!
+hothead_grumpy|hothead_grumpy_09|2|M;/fights_v16/hothead_grumpy_09_1_gr.wav;OLD-SCHOOL MUSCLE!|H;/fights_v16/hothead_grumpy_09_2_hh.wav;CHECK ENGINE LIGHT!
+hothead_grumpy|hothead_grumpy_10|2|H;/fights_v16/hothead_grumpy_10_1_hh.wav;3 AM CAR COMMERCIAL!|M;/fights_v16/hothead_grumpy_10_2_gr.wav;MISSED TURNPIKE EXIT!
+chill_hipster|chill_hipster_01|3|D;/fights_v16/chill_hipster_01_1_hp.wav;TRACK YOUR SNACKS?|S;/fights_v16/chill_hipster_01_2_ch.wav;FRIDGE VIBES ONLY.|D;/fights_v16/chill_hipster_01_3_hp.wav;TERRIBLE FRAMEWORK.
+chill_hipster|chill_hipster_02|3|S;/fights_v16/chill_hipster_02_1_ch.wav;PASS THAT GREEN DRINK.|D;/fights_v16/chill_hipster_02_2_hp.wav;SINGLE-ORIGIN MATCHA.|S;/fights_v16/chill_hipster_02_3_ch.wav;SINGLE-ORIGIN SNACKS.
+chill_hipster|chill_hipster_03|3|D;/fights_v16/chill_hipster_03_1_hp.wav;PRETTY URGENT, MAN.|S;/fights_v16/chill_hipster_03_2_ch.wav;DROP YOUR SHOULDERS.|D;/fights_v16/chill_hipster_03_3_hp.wav;HOW ARE YOU SO CALM?!
+chill_hipster|chill_hipster_04|3|S;/fights_v16/chill_hipster_04_1_ch.wav;SLOW DOWN, BUDDY.|D;/fights_v16/chill_hipster_04_2_hp.wav;NORMAL CADENCE!|S;/fights_v16/chill_hipster_04_3_ch.wav;HALF SPEED = GOOD VIBES.
+chill_hipster|chill_hipster_05|2|D;/fights_v16/chill_hipster_05_1_hp.wav;RECYCLE THAT PIZZA BOX?|S;/fights_v16/chill_hipster_05_2_ch.wav;ONE SLICE LEFT, MAN.
+chill_hipster|chill_hipster_06|2|S;/fights_v16/chill_hipster_06_1_ch.wav;STRESSED-OUT OWL.|D;/fights_v16/chill_hipster_06_2_hp.wav;WEIRDLY ACCURATE.
+chill_hipster|chill_hipster_07|2|D;/fights_v16/chill_hipster_07_1_hp.wav;MUNICIPAL BUDGETS!|S;/fights_v16/chill_hipster_07_2_ch.wav;FIRST: TACOS.
+chill_hipster|chill_hipster_08|2|S;/fights_v16/chill_hipster_08_1_ch.wav;GRADING MY HOMEWORK?|D;/fights_v16/chill_hipster_08_2_hp.wav;BASIC STANDARDS!
+chill_hipster|chill_hipster_09|2|D;/fights_v16/chill_hipster_09_1_hp.wav;ENVY YOUR CHILL.|S;/fights_v16/chill_hipster_09_2_ch.wav;HOP ON THE CHILL TRAIN.
+chill_hipster|chill_hipster_10|2|S;/fights_v16/chill_hipster_10_1_ch.wav;DO FACTS FALL OUT?|D;/fights_v16/chill_hipster_10_2_hp.wav;KEEPS HAIR OUT OF CHARTS!
+chill_grumpy|chill_grumpy_01|3|M;/fights_v16/chill_grumpy_01_1_gr.wav;WAKE UP, HIPPIE!|S;/fights_v16/chill_grumpy_01_2_ch.wav;GROW IT, DON'T MOW IT.|M;/fights_v16/chill_grumpy_01_3_gr.wav;WALKED INTO THAT ONE!
+chill_grumpy|chill_grumpy_02|3|S;/fights_v16/chill_grumpy_02_1_ch.wav;WHY ALWAYS YELLING?|M;/fights_v16/chill_grumpy_02_2_gr.wav;PASSION WINS, PAL!|S;/fights_v16/chill_grumpy_02_3_ch.wav;SILENT NACHO PLATTER.
+chill_grumpy|chill_grumpy_03|3|M;/fights_v16/chill_grumpy_03_1_gr.wav;6 AM ALARM CLOCK!|S;/fights_v16/chill_grumpy_03_2_ch.wav;6 AM = HARD PASS.|M;/fights_v16/chill_grumpy_03_3_gr.wav;SLEEPING THROUGH WORK!
+chill_grumpy|chill_grumpy_04|3|S;/fights_v16/chill_grumpy_04_1_ch.wav;TOSS A VEGGIE BURGER!|M;/fights_v16/chill_grumpy_04_2_gr.wav;TOTALLY ILLEGAL!|S;/fights_v16/chill_grumpy_04_3_ch.wav;EXTRA CHEESE THEN.
+chill_grumpy|chill_grumpy_05|2|M;/fights_v16/chill_grumpy_05_1_gr.wav;ZERO HUSTLE, SMILING!|S;/fights_v16/chill_grumpy_05_2_ch.wav;LESS YELLING, MORE SNACKS.
+chill_grumpy|chill_grumpy_06|2|S;/fights_v16/chill_grumpy_06_1_ch.wav;TALKING ACTION FIGURE.|M;/fights_v16/chill_grumpy_06_2_gr.wav;BEST COMPLIMENT!
+chill_grumpy|chill_grumpy_07|2|M;/fights_v16/chill_grumpy_07_1_gr.wav;WHAT'S YOUR 5-YEAR PLAN?|S;/fights_v16/chill_grumpy_07_2_ch.wav;STILL PICKING A MOVIE.
+chill_grumpy|chill_grumpy_08|2|S;/fights_v16/chill_grumpy_08_1_ch.wav;LET YOUR SCALP BREATHE.|M;/fights_v16/chill_grumpy_08_2_gr.wav;AERODYNAMIC & ICONIC!
+chill_grumpy|chill_grumpy_09|2|M;/fights_v16/chill_grumpy_09_1_gr.wav;DON'T CHECK STOCKS?!|S;/fights_v16/chill_grumpy_09_2_ch.wav;CHICKEN NOODLE STOCK.
+chill_grumpy|chill_grumpy_10|2|S;/fights_v16/chill_grumpy_10_1_ch.wav;YOU'RE KINDA FUNNY.|M;/fights_v16/chill_grumpy_10_2_gr.wav;STILL NEED A HAIRCUT!
