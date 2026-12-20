@@ -5,7 +5,9 @@
 #include <LittleFS.h>
 #include <Arduino_GFX_Library.h>
 #include "TCA9554.h"
+#ifndef XPOWERS_CHIP_AXP2101
 #define XPOWERS_CHIP_AXP2101
+#endif
 #include "XPowersLib.h"
 
 #include "board_pins.h"

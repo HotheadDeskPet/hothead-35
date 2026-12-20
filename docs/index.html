@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hothead 3.5 Desk Pet — 1-Click Web Flasher</title>
+  <meta name="description" content="Install Hothead 3.5 Desk Pet v1.0.0 on a Waveshare ESP32-Touch-LCD-3.5 from Chrome or Edge.">
+  <script type="module" src="https://unpkg.com/esp-web-tools@10/dist/web/install-button.js?module"></script>
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: #0c0c0e;
+      color: #ececf1;
+      line-height: 1.55;
+    }
+    main { max-width: 760px; margin: 0 auto; padding: 40px 20px 64px; }
+    h1 { font-size: 1.85rem; line-height: 1.2; margin: 0 0 8px; }
+    h1 span { color: #ff3b3b; }
+    .sub { color: #b7b7c2; margin: 0 0 28px; }
+    .card {
+      background: #16161a;
+      border: 1px solid #2a2a31;
+      border-radius: 16px;
+      padding: 22px 22px 18px;
+      margin: 18px 0;
+    }
+    h2 { font-size: 1.15rem; margin: 0 0 10px; color: #ff6b6b; }
+    ol, ul { margin: 8px 0 4px; padding-left: 1.25rem; }
+    li { margin: 6px 0; }
+    code { background: #24242b; padding: 1px 6px; border-radius: 6px; font-size: 0.92em; }
+    a { color: #7ec8ff; }
+    .install {
+      display: flex;
+      justify-content: center;
+      padding: 28px 12px 18px;
+    }
+    esp-web-install-button {
+      --esp-tools-button-color: #e10600;
+      --esp-tools-button-text-color: #ffffff;
+      --esp-tools-button-border-radius: 12px;
+    }
+    .note { color: #c8c8d2; font-size: 0.95rem; }
+    footer { margin-top: 28px; color: #9a9aa6; font-size: 0.92rem; }
+    .warn { border-color: #6a3030; background: #1c1212; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1><span>Hothead 3.5</span> Desk Pet — 1-Click Web Flasher</h1>
+    <p class="sub">Public release v1.0.0. Flash the full firmware and built-in voice clips from Chrome or Edge. No PlatformIO install needed.</p>
+
+    <section class="card">
+      <h2>Install</h2>
+      <div class="install">
+        <esp-web-install-button manifest="./manifest.json">
+          <button slot="activate" style="font-size:1.25rem;padding:14px 28px;border:0;border-radius:12px;background:#e10600;color:#fff;font-weight:700;cursor:pointer;">Install Hothead 3.5</button>
+          <span slot="unsupported">Web flashing needs desktop Chrome or Edge, opened over HTTPS.</span>
+          <span slot="not-allowed">Web flashing needs HTTPS (this GitHub Pages site) and desktop Chrome or Edge.</span>
+        </esp-web-install-button>
+      </div>
+      <p class="note">The installer writes <code>Hothead-35-Public-v1.0.0.factory.bin</code> at offset <code>0x0</code>. That image is about 16 MB and includes the firmware plus the built-in Hothead voice clips, so flashing takes about 2–3 minutes. Do not unplug USB until it finishes.</p>
+    </section>
+
+    <section class="card warn">
+      <h2>Hardware requirements</h2>
+      <ul>
+        <li>Waveshare <strong>ESP32-Touch-LCD-3.5</strong> — classic <strong>ESP32</strong>, 16 MB flash, 2 MB PSRAM.</li>
+        <li><strong>Not</strong> the ESP32-S3 version of this board. This image is built for the classic ESP32.</li>
+        <li>A USB-C <strong>data</strong> cable (charge-only cables will not show a serial port).</li>
+        <li>Desktop <strong>Chrome</strong> or <strong>Edge</strong>. Safari and Firefox cannot flash over USB.</li>
+        <li>Optional: a FAT32 microSD card for Chill Guy, Hipster, Grumpy, and fight clips.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>3-step USB-C flash</h2>
+      <ol>
+        <li>Plug the Waveshare ESP32-Touch-LCD-3.5 into the computer with a USB-C data cable.</li>
+        <li>Click <strong>Install Hothead 3.5</strong>, choose the board's serial port, and confirm install. If it does not connect, hold the side <strong>BOOT</strong> button, tap <strong>RESET</strong>, then release <strong>BOOT</strong>, and try again.</li>
+        <li>When flashing finishes, tap <strong>RESET</strong> or unplug and replug USB-C. Hothead starts on his own. No SD card and no Wi-Fi are required for the basic desk pet.</li>
+      </ol>
+    </section>
+
+    <section class="card">
+      <h2>SD card setup</h2>
+      <p>Hothead works without an SD card. The other roster characters need the SD pack.</p>
+      <ol>
+        <li>Download <a href="https://github.com/HotheadDeskPet/hothead-35/releases">Hothead-35-Public-v1.0.0-SD-Pack.zip</a> from the GitHub release (or use the <code>sd_card/</code> folder in the repo).</li>
+        <li>Format a microSD card as <strong>FAT32</strong>.</li>
+        <li>Unzip the pack and copy the <em>contents</em> of the <code>sd_card</code> folder to the root of the card:
+          <ul>
+            <li><code>chill/</code> — Chill Guy voice clips</li>
+            <li><code>hipster/</code> — Hipster voice clips</li>
+            <li><code>grumpy/</code> — Grumpy voice clips</li>
+            <li><code>fights/</code> and <code>fights_v16/</code> — fight clips</li>
+            <li><code>ui/</code> — character sprites</li>
+          </ul>
+        </li>
+        <li>Insert the card and power the board on. Without the card, the other characters show “INSERT SD CARD”.</li>
+      </ol>
+    </section>
+
+    <section class="card">
+      <h2>Source and docs</h2>
+      <p><a href="https://github.com/HotheadDeskPet/hothead-35">github.com/HotheadDeskPet/hothead-35</a></p>
+      <p class="note">Later firmware updates can be sent over Wi-Fi from the web remote using the <code>-app.bin</code> file, not this factory image. Licensed under GPL-3.0.</p>
+    </section>
+
+    <footer>Hothead 3.5 Desk Pet public release v1.0.0</footer>
+  </main>
+</body>
+</html>

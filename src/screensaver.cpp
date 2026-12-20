@@ -563,7 +563,7 @@ static void tickStealth() {
 // ===========================================================================
 // MODE 2 — Bouncing Roster (DVD style)
 // ===========================================================================
-static const int B2_W = 196, B2_H = 64;
+static const int B2_W = 228, B2_H = 64;   // wide enough for "HOTHEAD" (ends ~x+214) + right margin
 static float s_b2x, s_b2y, s_b2vx, s_b2vy;
 static int   s_b2px, s_b2py;
 static uint8_t s_b2Color = 0;

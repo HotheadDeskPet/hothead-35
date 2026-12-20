@@ -20,10 +20,9 @@ cp "$BUILD/firmware.bin" "$OUT_APP"
 
 echo "[4/4] Merging dual-OTA factory image -> $OUT_BIN"
 BOOT_APP0=$(find ~/.platformio/packages/framework-arduinoespressif32 -name "boot_app0.bin" | head -n 1)
-ESPTOOL=$(find ~/.platformio/packages/tool-esptoolpy -name "esptool.py" | head -n 1)
 
-"$PY" "$ESPTOOL" --chip esp32 merge_bin -o "$OUT_BIN" \
-  --flash_mode qio --flash_freq 80m --flash_size 16MB \
+"$PY" -m esptool --chip esp32 merge-bin -o "$OUT_BIN" \
+  --flash-mode keep --flash-freq keep --flash-size 16MB \
   0x1000   "$BUILD/bootloader.bin" \
   0x8000   "$BUILD/partitions.bin" \
   0xe000   "$BOOT_APP0" \

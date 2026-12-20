@@ -595,7 +595,8 @@ static void audioTaskLoop(void* arg) {
         sumSq += (double)clean * (double)clean;
 
         if (s_recording && s_recBuf && s_recSamples < AUDIO_MAX_REC_SAMPLES) {
-          s_recBuf[s_recSamples++] = clean;
+          s_recBuf[s_recSamples] = clean;
+          s_recSamples = s_recSamples + 1;
         }
       }
 

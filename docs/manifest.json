@@ -1,0 +1,17 @@
+{
+  "name": "Hothead 3.5 Desk Pet",
+  "version": "1.0.0",
+  "funding_url": "https://github.com/HotheadDeskPet/hothead-35",
+  "new_install_prompt_erase": false,
+  "builds": [
+    {
+      "chipFamily": "ESP32",
+      "parts": [
+        {
+          "path": "./firmware/Hothead-35-Public-v1.0.0.factory.bin",
+          "offset": 0
+        }
+      ]
+    }
+  ]
+}
