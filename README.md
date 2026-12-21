@@ -66,7 +66,10 @@ Or build both release images at once:
 # -> release/Hothead-35-Public-v1.0.0.factory.bin  (full image incl. voice clips, flash at 0x0)
 ```
 
-Browser flashing: open <https://espressif.github.io/esptool-js/>, connect, and write
+Easiest install: open the 1-Click Web Flasher at <https://hotheaddeskpet.github.io/hothead-35/> in desktop
+Chrome or Edge and click **Install Hothead 3.5**.
+
+Manual browser flashing: open <https://espressif.github.io/esptool-js/>, connect, and write
 release/Hothead-35-Public-v1.0.0.factory.bin at address 0x0.
 
 Later updates can be sent over Wi-Fi: open the web remote, **Settings -> Firmware Update (Wi-Fi OTA)**,
@@ -92,7 +95,10 @@ The clock uses US Eastern time (with daylight saving) by default.
 
 ## SD card layout
 
-Use a FAT32 MicroSD card. Copy the contents of the [sd_card/](sd_card/) folder to the root of the card:
+Use a FAT32 MicroSD card. Download `Hothead-35-Public-v1.0.0-SD-Pack.zip` from the
+[v1.0.0 release](https://github.com/HotheadDeskPet/hothead-35/releases/tag/v1.0.0) and unzip it
+**directly to the root** of the card. The zip is flat (no top-level folder), so the card ends up like this.
+If you use the repo instead, copy the contents of the [sd_card/](sd_card/) folder to the root of the card.
 
 ```text
 SD:/
