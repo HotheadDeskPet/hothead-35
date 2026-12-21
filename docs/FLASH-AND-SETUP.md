@@ -7,7 +7,7 @@
 3. Click **Connect** and select the ESP32 USB-Serial COM port.
    - *Tip:* If it doesn't enter bootloader automatically, hold the side **BOOT** button, tap **RESET**, then release **BOOT**.
 4. Under **Flash Address**, enter: `0x0`
-5. Click **Choose File** and select: `Hothead-35-v1.0.factory.bin`
+5. Click **Choose File** and select: `Hothead-35-Public-v1.0.0.factory.bin`
 6. Click **Program**.
    - *Note:* Because this single image includes both the firmware AND all 90+ baked-in offline voice clips in LittleFS (~16 MB image), flashing takes ~2–3 minutes at 921600 baud.
 7. When it says **Leaving... Hard resetting via RTS pin**, tap the side **RESET** button (or unplug/replug USB-C). Hothead wakes up immediately — **no SD card and no Wi-Fi required!**
