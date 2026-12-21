@@ -6,6 +6,13 @@ with three roster friends: **Chill Guy**, **Hipster** and **Grumpy**.
 
 Public release **v1.0.0**. Licensed under the GNU GPL v3 (see [LICENSE](LICENSE)).
 
+### Demo Video & 1-Click Web Flasher
+
+[![Watch the Hothead 3.5 Demo on YouTube](https://img.youtube.com/vi/heAG9qKhiqo/hqdefault.jpg)](https://www.youtube.com/watch?v=heAG9qKhiqo)
+
+- **Watch demo:** [Hothead 3.5 Desk Pet on YouTube](https://www.youtube.com/watch?v=heAG9qKhiqo)
+- **Install over USB-C (Chrome/Edge):** [1-Click Web Flasher](https://hotheaddeskpet.github.io/hothead-35/)
+
 ## Hardware
 
 | Part | Details |
